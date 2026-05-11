@@ -1,0 +1,39 @@
+header{
+flex-direction: column;
+display: flex;
+justify-content: center;
+align-items: center;
+border: 2px red solid;
+}
+header img{
+    width: 250px;
+    height: auto;
+    }
+section{
+    border: 2px black solid;
+}
+h2{
+    display: flex;
+justify-content: center;
+align-content: center;
+}
+p{
+    display: flex;
+    justify-content: center;
+    align-content: center;}
+a{
+    border: 2px purple solid;
+}
+#galeria{  
+    display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#galeria img{
+    width: 200px;
+height: auto;
+}
+#importancia img{
+    width: 200px;
+height: auto;
+}
